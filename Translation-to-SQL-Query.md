@@ -8,6 +8,8 @@ FROM <owner>
 LEFT JOIN <owned> ON <owner.link> = <owned.id>
 ```
 
+Fields from the owned object will be prepended with something, and `jdbcToInstance(ResultSet)` will have to be prepared to handle that.
+
 ## Multilink
 
 ```sql
